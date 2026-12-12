@@ -1,0 +1,573 @@
+{
+  "as_of_date": "2026-10-24",
+  "kpis": {
+    "Sign-ups": {
+      "value": "8,000",
+      "definition": "Registered users in the clean users table (one account = one user)."
+    },
+    "Activated users": {
+      "value": "6,429",
+      "definition": "Users with at least one successful payment."
+    },
+    "Activation rate": {
+      "value": "80.4%",
+      "definition": "Share of sign-ups that ever made a successful payment."
+    },
+    "Successful payments": {
+      "value": "115,175",
+      "definition": "Clean transactions with status 'Success'."
+    },
+    "Failed-payment rate": {
+      "value": "4.1%",
+      "definition": "Share of clean payment attempts that failed."
+    },
+    "Gross payment value (GPV)": {
+      "value": "KES 152.5M",
+      "definition": "Total value of successful payments. This is money moved, not PesaPap's income."
+    },
+    "Net revenue": {
+      "value": "KES 1.87M",
+      "definition": "PesaPap's earnings: amount x product fee % (fee rates are assumptions)."
+    },
+    "Average revenue per sign-up (ARPU)": {
+      "value": "KES 234",
+      "definition": "Net revenue divided by all sign-ups, to date."
+    },
+    "Average revenue per activated user": {
+      "value": "KES 291",
+      "definition": "Net revenue divided by users who paid at least once."
+    },
+    "Monthly active users, 2026-09": {
+      "value": "3,330",
+      "definition": "Distinct users with a successful payment in 2026-09, the latest complete month."
+    },
+    "Peak monthly active users": {
+      "value": "4,419 (2026-06)",
+      "definition": "Highest monthly active users in any complete month."
+    },
+    "Day-90 retention": {
+      "value": "57.6%",
+      "definition": "Share of sign-ups with a successful payment 61 to 90 days after signing up."
+    },
+    "Churn rate": {
+      "value": "53.1%",
+      "definition": "Share of activated users with no successful payment in the 30 days before the as-of date."
+    },
+    "Acquisition payback ratio": {
+      "value": "1.23x",
+      "definition": "Net revenue earned divided by what was spent on acquiring sign-ups (cost per sign-up is an assumption). Above 1 means the spend has been earned back."
+    }
+  },
+  "totals": {
+    "sign_ups": 8000,
+    "activated": 6429,
+    "gpv_kes": 152465205.0,
+    "net_revenue_kes": 1868195.0,
+    "acquisition_cost_kes": 1518300.0,
+    "payback_ratio": 1.2304518211157216,
+    "churn_rate_pct": 53.112561693997776,
+    "day90_retention_pct": 57.574999999999996,
+    "peak_month": "2026-06",
+    "peak_mau": 4419,
+    "latest_full_month": "2026-09",
+    "latest_mau": 3330,
+    "mau_drop_pct": 24.643584521384927
+  },
+  "channels": [
+    {
+      "channel": "Referral",
+      "signups": 1941,
+      "activated_users": 1773,
+      "activation_rate_pct": 91.3,
+      "net_revenue_per_signup_kes": 352.4,
+      "cost_per_signup_kes": 220.0,
+      "payback_ratio": 1.6,
+      "retained_day90": 1450,
+      "day90_retention_pct": 74.7,
+      "profit_per_signup_kes": 132.4
+    },
+    {
+      "channel": "Agent",
+      "signups": 1545,
+      "activated_users": 1325,
+      "activation_rate_pct": 85.8,
+      "net_revenue_per_signup_kes": 262.8,
+      "cost_per_signup_kes": 320.0,
+      "payback_ratio": 0.82,
+      "retained_day90": 990,
+      "day90_retention_pct": 64.1,
+      "profit_per_signup_kes": -57.2
+    },
+    {
+      "channel": "Search",
+      "signups": 2118,
+      "activated_users": 1701,
+      "activation_rate_pct": 80.3,
+      "net_revenue_per_signup_kes": 219.2,
+      "cost_per_signup_kes": 180.0,
+      "payback_ratio": 1.22,
+      "retained_day90": 1195,
+      "day90_retention_pct": 56.4,
+      "profit_per_signup_kes": 39.2
+    },
+    {
+      "channel": "Social",
+      "signups": 2396,
+      "activated_users": 1630,
+      "activation_rate_pct": 68.0,
+      "net_revenue_per_signup_kes": 131.0,
+      "cost_per_signup_kes": 90.0,
+      "payback_ratio": 1.46,
+      "retained_day90": 971,
+      "day90_retention_pct": 40.5,
+      "profit_per_signup_kes": 41.0
+    }
+  ],
+  "counties": [
+    {
+      "county": "Mombasa",
+      "signups": 1093,
+      "activation_rate_pct": 78.3,
+      "net_revenue_per_signup_kes": 188.2,
+      "activated_users": 856,
+      "churned_users": 548,
+      "churn_rate_pct": 64.0
+    },
+    {
+      "county": "Uasin Gishu",
+      "signups": 688,
+      "activation_rate_pct": 79.8,
+      "net_revenue_per_signup_kes": 222.6,
+      "activated_users": 549,
+      "churned_users": 313,
+      "churn_rate_pct": 57.0
+    },
+    {
+      "county": "Machakos",
+      "signups": 637,
+      "activation_rate_pct": 77.9,
+      "net_revenue_per_signup_kes": 195.3,
+      "activated_users": 496,
+      "churned_users": 274,
+      "churn_rate_pct": 55.2
+    },
+    {
+      "county": "Kiambu",
+      "signups": 826,
+      "activation_rate_pct": 78.8,
+      "net_revenue_per_signup_kes": 251.2,
+      "activated_users": 651,
+      "churned_users": 352,
+      "churn_rate_pct": 54.1
+    },
+    {
+      "county": "Nakuru",
+      "signups": 888,
+      "activation_rate_pct": 81.9,
+      "net_revenue_per_signup_kes": 225.4,
+      "activated_users": 727,
+      "churned_users": 384,
+      "churn_rate_pct": 52.8
+    },
+    {
+      "county": "Kisumu",
+      "signups": 786,
+      "activation_rate_pct": 80.5,
+      "net_revenue_per_signup_kes": 227.3,
+      "activated_users": 633,
+      "churned_users": 327,
+      "churn_rate_pct": 51.7
+    },
+    {
+      "county": "Nairobi",
+      "signups": 2364,
+      "activation_rate_pct": 81.3,
+      "net_revenue_per_signup_kes": 268.8,
+      "activated_users": 1921,
+      "churned_users": 904,
+      "churn_rate_pct": 47.1
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-01",
+      "active_users": 745,
+      "transactions": 1953,
+      "gpv_kes": 2714915.0,
+      "net_revenue_kes": 33018.0,
+      "revenue_per_day_kes": 1065.1,
+      "mom_growth_pct": null,
+      "trend": "First month",
+      "coverage": "Full month"
+    },
+    {
+      "month": "2026-02",
+      "active_users": 1635,
+      "transactions": 5257,
+      "gpv_kes": 7252911.0,
+      "net_revenue_kes": 89193.0,
+      "revenue_per_day_kes": 3185.5,
+      "mom_growth_pct": 199.1,
+      "trend": "Growth",
+      "coverage": "Full month"
+    },
+    {
+      "month": "2026-03",
+      "active_users": 2490,
+      "transactions": 9078,
+      "gpv_kes": 11878875.0,
+      "net_revenue_kes": 146640.0,
+      "revenue_per_day_kes": 4730.3,
+      "mom_growth_pct": 48.5,
+      "trend": "Growth",
+      "coverage": "Full month"
+    },
+    {
+      "month": "2026-04",
+      "active_users": 3176,
+      "transactions": 11732,
+      "gpv_kes": 15438373.0,
+      "net_revenue_kes": 189702.0,
+      "revenue_per_day_kes": 6323.4,
+      "mom_growth_pct": 33.7,
+      "trend": "Growth",
+      "coverage": "Full month"
+    },
+    {
+      "month": "2026-05",
+      "active_users": 3896,
+      "transactions": 14597,
+      "gpv_kes": 19308848.0,
+      "net_revenue_kes": 237544.0,
+      "revenue_per_day_kes": 7662.7,
+      "mom_growth_pct": 21.2,
+      "trend": "Growth",
+      "coverage": "Full month"
+    },
+    {
+      "month": "2026-06",
+      "active_users": 4419,
+      "transactions": 16934,
+      "gpv_kes": 22910773.0,
+      "net_revenue_kes": 279146.0,
+      "revenue_per_day_kes": 9304.9,
+      "mom_growth_pct": 21.4,
+      "trend": "Growth",
+      "coverage": "Full month"
+    },
+    {
+      "month": "2026-07",
+      "active_users": 4237,
+      "transactions": 17306,
+      "gpv_kes": 22520200.0,
+      "net_revenue_kes": 275821.0,
+      "revenue_per_day_kes": 8897.5,
+      "mom_growth_pct": -4.4,
+      "trend": "Flat (within 5%)",
+      "coverage": "Full month"
+    },
+    {
+      "month": "2026-08",
+      "active_users": 3770,
+      "transactions": 15481,
+      "gpv_kes": 20328798.0,
+      "net_revenue_kes": 249450.0,
+      "revenue_per_day_kes": 8046.8,
+      "mom_growth_pct": -9.6,
+      "trend": "Decline",
+      "coverage": "Full month"
+    },
+    {
+      "month": "2026-09",
+      "active_users": 3330,
+      "transactions": 13448,
+      "gpv_kes": 17796690.0,
+      "net_revenue_kes": 216642.0,
+      "revenue_per_day_kes": 7221.4,
+      "mom_growth_pct": -10.3,
+      "trend": "Decline",
+      "coverage": "Full month"
+    },
+    {
+      "month": "2026-10",
+      "active_users": 2782,
+      "transactions": 9389,
+      "gpv_kes": 12314822.0,
+      "net_revenue_kes": 151038.0,
+      "revenue_per_day_kes": 6293.3,
+      "mom_growth_pct": -12.9,
+      "trend": "Decline",
+      "coverage": "Partial month"
+    }
+  ],
+  "rfm": [
+    {
+      "segment": "Champions",
+      "users": 2814,
+      "pct_of_users": 35.2,
+      "avg_recency_days": 9.0,
+      "avg_transactions": 28.0,
+      "net_revenue_kes": 1278278.0,
+      "pct_of_net_revenue": 68.4
+    },
+    {
+      "segment": "Loyal, cooling",
+      "users": 829,
+      "pct_of_users": 10.4,
+      "avg_recency_days": 57.0,
+      "avg_transactions": 19.3,
+      "net_revenue_kes": 250906.0,
+      "pct_of_net_revenue": 13.4
+    },
+    {
+      "segment": "At risk",
+      "users": 816,
+      "pct_of_users": 10.2,
+      "avg_recency_days": 145.0,
+      "avg_transactions": 15.6,
+      "net_revenue_kes": 214334.0,
+      "pct_of_net_revenue": 11.5
+    },
+    {
+      "segment": "Lost",
+      "users": 1476,
+      "pct_of_users": 18.4,
+      "avg_recency_days": 176.0,
+      "avg_transactions": 3.5,
+      "net_revenue_kes": 83595.0,
+      "pct_of_net_revenue": 4.5
+    },
+    {
+      "segment": "Low engagement",
+      "users": 298,
+      "pct_of_users": 3.7,
+      "avg_recency_days": 61.0,
+      "avg_transactions": 4.9,
+      "net_revenue_kes": 23764.0,
+      "pct_of_net_revenue": 1.3
+    },
+    {
+      "segment": "New / building",
+      "users": 196,
+      "pct_of_users": 2.5,
+      "avg_recency_days": 14.0,
+      "avg_transactions": 5.3,
+      "net_revenue_kes": 17317.0,
+      "pct_of_net_revenue": 0.9
+    },
+    {
+      "segment": "Never transacted",
+      "users": 1571,
+      "pct_of_users": 19.6,
+      "avg_recency_days": null,
+      "avg_transactions": 0.0,
+      "net_revenue_kes": 0.0,
+      "pct_of_net_revenue": 0.0
+    }
+  ],
+  "concentration": [
+    {
+      "revenue_tenth": 1,
+      "users": 800,
+      "net_revenue_kes": 769797.0,
+      "pct_of_net_revenue": 41.2,
+      "cumulative_pct": 41.2
+    },
+    {
+      "revenue_tenth": 2,
+      "users": 800,
+      "net_revenue_kes": 378225.0,
+      "pct_of_net_revenue": 20.2,
+      "cumulative_pct": 61.5
+    },
+    {
+      "revenue_tenth": 3,
+      "users": 800,
+      "net_revenue_kes": 258113.0,
+      "pct_of_net_revenue": 13.8,
+      "cumulative_pct": 75.3
+    },
+    {
+      "revenue_tenth": 4,
+      "users": 800,
+      "net_revenue_kes": 184045.0,
+      "pct_of_net_revenue": 9.9,
+      "cumulative_pct": 85.1
+    },
+    {
+      "revenue_tenth": 5,
+      "users": 800,
+      "net_revenue_kes": 127518.0,
+      "pct_of_net_revenue": 6.8,
+      "cumulative_pct": 91.9
+    },
+    {
+      "revenue_tenth": 6,
+      "users": 800,
+      "net_revenue_kes": 85288.0,
+      "pct_of_net_revenue": 4.6,
+      "cumulative_pct": 96.5
+    },
+    {
+      "revenue_tenth": 7,
+      "users": 800,
+      "net_revenue_kes": 48365.0,
+      "pct_of_net_revenue": 2.6,
+      "cumulative_pct": 99.1
+    },
+    {
+      "revenue_tenth": 8,
+      "users": 800,
+      "net_revenue_kes": 16788.0,
+      "pct_of_net_revenue": 0.9,
+      "cumulative_pct": 100.0
+    },
+    {
+      "revenue_tenth": 9,
+      "users": 800,
+      "net_revenue_kes": 54.0,
+      "pct_of_net_revenue": 0.0,
+      "cumulative_pct": 100.0
+    },
+    {
+      "revenue_tenth": 10,
+      "users": 800,
+      "net_revenue_kes": 0.0,
+      "pct_of_net_revenue": 0.0,
+      "cumulative_pct": 100.0
+    }
+  ],
+  "products": [
+    {
+      "product": "Bill Pay",
+      "category": "Bills",
+      "fee_pct": 1.2,
+      "transactions": 23062,
+      "gpv_kes": 54648690.0,
+      "pct_of_gpv": 35.8,
+      "net_revenue_kes": 655784.0,
+      "pct_of_net_revenue": 35.1,
+      "avg_txn_value_kes": 2370.0
+    },
+    {
+      "product": "Send Money",
+      "category": "Person to person",
+      "fee_pct": 1.0,
+      "transactions": 40370,
+      "gpv_kes": 65137977.0,
+      "pct_of_gpv": 42.7,
+      "net_revenue_kes": 651380.0,
+      "pct_of_net_revenue": 34.9,
+      "avg_txn_value_kes": 1614.0
+    },
+    {
+      "product": "Airtime",
+      "category": "Top-up",
+      "fee_pct": 3.0,
+      "transactions": 34510,
+      "gpv_kes": 13618286.0,
+      "pct_of_gpv": 8.9,
+      "net_revenue_kes": 408549.0,
+      "pct_of_net_revenue": 21.9,
+      "avg_txn_value_kes": 395.0
+    },
+    {
+      "product": "Merchant Pay",
+      "category": "Merchant",
+      "fee_pct": 0.8,
+      "transactions": 17233,
+      "gpv_kes": 19060252.0,
+      "pct_of_gpv": 12.5,
+      "net_revenue_kes": 152482.0,
+      "pct_of_net_revenue": 8.2,
+      "avg_txn_value_kes": 1106.0
+    }
+  ],
+  "tests": {
+    "channel_retention": {
+      "chi2": 546.1677506733079,
+      "p": 4.705176583115339e-118,
+      "dof": 3,
+      "cramers_v": 0.261287138669632
+    },
+    "channel_revenue_kruskal": {
+      "H": 815.5979473577402,
+      "p": 1.7921140270800222e-176,
+      "epsilon_sq": 0.10162555619781644
+    },
+    "county_churn": {
+      "chi2": 74.21513492937832,
+      "p": 5.567748779738514e-14
+    },
+    "mombasa_vs_rest": {
+      "mombasa_pct": 64.01869158878505,
+      "rest_pct": 51.316053847699415,
+      "diff_pp": 12.702637741085631,
+      "ci_low": 9.200353235087125,
+      "ci_high": 16.204922247084138,
+      "p": 5.9916365461479416e-12
+    },
+    "pairwise": [
+      {
+        "comparison": "Referral vs Agent",
+        "difference (pp)": 10.6260910451,
+        "95% CI low": 7.5498066316,
+        "95% CI high": 13.7023754585,
+        "adjusted p": "<0.001"
+      },
+      {
+        "comparison": "Referral vs Search",
+        "difference (pp)": 18.2826089177,
+        "95% CI low": 15.4190800568,
+        "95% CI high": 21.1461377787,
+        "adjusted p": "<0.001"
+      },
+      {
+        "comparison": "Referral vs Social",
+        "difference (pp)": 34.1778844872,
+        "95% CI low": 31.4202498545,
+        "95% CI high": 36.9355191199,
+        "adjusted p": "<0.001"
+      },
+      {
+        "comparison": "Agent vs Search",
+        "difference (pp)": 7.6565178727,
+        "95% CI low": 4.46542213,
+        "95% CI high": 10.8476136154,
+        "adjusted p": "<0.001"
+      },
+      {
+        "comparison": "Agent vs Social",
+        "difference (pp)": 23.5517934421,
+        "95% CI low": 20.4553691706,
+        "95% CI high": 26.6482177137,
+        "adjusted p": "<0.001"
+      },
+      {
+        "comparison": "Search vs Social",
+        "difference (pp)": 15.8952755694,
+        "95% CI low": 13.010121325,
+        "95% CI high": 18.7804298139,
+        "adjusted p": "<0.001"
+      }
+    ]
+  },
+  "scenarios": {
+    "profit_gain_per_1000_agent_to_referral": 189599.99999999997,
+    "agent_loss_total": -88373.99999999999,
+    "social_extra_retained": 239.60000000000002,
+    "social_gain_kes": 56022.77002399554,
+    "mombasa_extra_active": 108.734579063693,
+    "mombasa_gain_kes": 26131.25409382224,
+    "cooling_users": 829,
+    "cooling_revenue_kes": 250906.0,
+    "cooling_per_10pct_kes": 25090.600000000002
+  },
+  "data_quality": {
+    "raw_transactions": 125635,
+    "duplicates_removed": 1489,
+    "quarantined": 4032,
+    "clean_transactions": 120114,
+    "shared_phone_accounts": 112
+  }
+}

@@ -1,0 +1,6 @@
+# Generated or local files: recreate with the steps in README.md
+data/raw/
+*.db
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

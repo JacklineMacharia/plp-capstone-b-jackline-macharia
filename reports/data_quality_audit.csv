@@ -1,0 +1,18 @@
+dimension,check,table,column,rows_affected,pct_of_table
+Completeness,County is missing,users,county,240,3.0
+Completeness,Amount is missing,transactions,amount,751,0.6
+Uniqueness,Duplicate transaction rows (same txn_id),transactions,txn_id,1489,1.19
+Uniqueness,Accounts sharing a phone number with another account,users,phone_number,112,1.4
+Consistency,"County written in a non-standard form (case, spaces, hyphen, 'County')",users,county,245,3.06
+Consistency,Product label differs from the reference list (case),transactions,product,3757,2.99
+Consistency,Status written in a non-standard form (case),transactions,status,2503,1.99
+Consistency,Transaction refers to a user_id that does not exist,transactions,user_id,251,0.2
+Validity,Phone number is not a valid 07XXXXXXXX number,users,phone_number,80,1.0
+Validity,Signup date not in ISO YYYY-MM-DD format,users,signup_date,120,1.5
+Validity,Transaction date not in ISO YYYY-MM-DD format,transactions,txn_date,1223,0.97
+Validity,Amount is not a number,transactions,amount,127,0.1
+Validity,Amount is zero or negative,transactions,amount,500,0.4
+Accuracy,Transaction dated before the user signed up,transactions,txn_date,1859,1.48
+Accuracy,"Amount above the assumed single-transaction limit (KES 250,000)",transactions,amount,189,0.15
+Timeliness,Transaction dated after the extract date (2026-10-24),transactions,txn_date,446,0.35
+Timeliness,Signup dated after the extract date (2026-10-24),users,signup_date,0,0.0

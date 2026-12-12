@@ -1,0 +1,23 @@
+step,table,rule,action,rows_affected,rows_after,justification
+U0,users,Rows received,none,8000,8000,Starting point.
+T0,transactions,Rows received,none,125635,125635,Starting point.
+U1,users,County spelling variants,standardised to the most common spelling,245,8000,"Case, spacing, hyphens and a trailing 'County' split one county into several groups."
+U2,users,County missing,kept; county set to 'Unknown' and flagged,240,8000,"The county cannot be inferred, and dropping the user would lose their activity. 'Unknown' keeps them visible."
+U3,users,Signup date in a second format (dd/mm/yyyy),parsed to a proper date,120,8000,"Both formats are unambiguous here (ISO has the year first), so no information is lost."
+U3b,users,Signup date unparseable or after the extract date,set to missing,0,8000,A signup cannot be in the future; none were expected after parsing.
+U4,users,Phone number not a valid 07XXXXXXXX number,flagged (phone_valid = False),80,8000,Kept: the account and its transactions are still real. It just cannot be used to link accounts.
+U5,users,Several accounts share one phone number,kept and flagged (shared_phone = True),112,8000,"May be one person who registered twice, or a shared SIM. We cannot tell, so accounts are not merged."
+U6,users,Raw phone number (personal data),replaced by user_key (HMAC-SHA256) and dropped,8000,8000,"Data minimisation: analysis needs to link records, not to know who someone is."
+T1,transactions,Duplicate rows (same txn_id),removed (first copy kept),1489,124146,An identical repeated row would double-count payments.
+T2,transactions,Product label in the wrong case,mapped to the reference list,3724,124146,Matching is case-insensitive against the products table.
+T3,transactions,Status in the wrong case,standardised to Success / Failed,2482,124146,One label per outcome.
+T4,transactions,Transaction date in a second format (dd/mm/yyyy),parsed to a proper date,1211,124146,Same reasoning as signup dates.
+T5,transactions,"Amount is text, not a number (for example 'N/A')",converted to missing,124,124146,Needed before any arithmetic; the row is judged in step T6.
+T6,transactions,Rejected: unknown_user,moved to quarantine (rejected table),249,123897,Transaction for a user that does not exist (broken link).
+T6,transactions,Rejected: future_date,moved to quarantine (rejected table),438,123459,"Dated after the extract date, which is impossible."
+T6,transactions,Rejected: before_signup,moved to quarantine (rejected table),1836,121623,"Dated before the user signed up, which is impossible."
+T6,transactions,Rejected: missing_or_invalid_amount,moved to quarantine (rejected table),1330,120293,"No usable amount, so value and revenue cannot be calculated."
+T6,transactions,Rejected: over_limit,moved to quarantine (rejected table),179,120114,"Above the assumed limit of KES 250,000 for one transaction: likely a keying error."
+T7,transactions,"Amount above the IQR fence (KES 3,516)",kept and flagged (is_outlier = True),9212,120114,"Payment amounts are naturally right-skewed, so large values are real. Flagged for transparency, not removed."
+U7,users,Rows after cleaning,none,0,8000,No users were removed.
+T8,transactions,Rows after cleaning,none,0,120114,Clean transactions available for analysis.
